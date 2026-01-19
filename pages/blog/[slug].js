@@ -36,7 +36,7 @@ const BlogPost = ({ post }) => {
         }`}
       >
         <Header isBlog={true} />
-        <div className="mt-10 flex flex-col">
+        <main id="main-content" className="mt-10 flex flex-col">
           <img
             className="w-full h-96 rounded-lg shadow-lg object-cover"
             src={post.image}
@@ -54,8 +54,8 @@ const BlogPost = ({ post }) => {
           >
             {post.tagline}
           </h2>
-        </div>
-        <ContentSection content={post.content}></ContentSection>
+          <ContentSection content={post.content}></ContentSection>
+        </main>
         <Footer />
       </div>
       {process.env.NODE_ENV === "development" && (
