@@ -20,6 +20,12 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
 
   return (
     <>
+      <a
+        href="#main-content"
+        className="absolute top-0 left-0 -translate-y-full focus:translate-y-0 transition-transform z-[100] bg-white text-black px-4 py-2 border border-black focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-black"
+      >
+        Skip to content
+      </a>
       <Popover className="block tablet:hidden mt-8">
         {({ open }) => (
           <>
