@@ -36,26 +36,28 @@ const BlogPost = ({ post }) => {
         }`}
       >
         <Header isBlog={true} />
-        <div className="mt-10 flex flex-col">
-          <img
-            className="w-full h-96 rounded-lg shadow-lg object-cover"
-            src={post.image}
-            alt={post.title}
-          ></img>
-          <h1
-            ref={textOne}
-            className="mt-10 text-4xl mob:text-2xl laptop:text-6xl text-bold"
-          >
-            {post.title}
-          </h1>
-          <h2
-            ref={textTwo}
-            className="mt-2 text-xl max-w-4xl text-darkgray opacity-50"
-          >
-            {post.tagline}
-          </h2>
-        </div>
-        <ContentSection content={post.content}></ContentSection>
+        <main id="main-content">
+          <div className="mt-10 flex flex-col">
+            <img
+              className="w-full h-96 rounded-lg shadow-lg object-cover"
+              src={post.image}
+              alt={post.title}
+            ></img>
+            <h1
+              ref={textOne}
+              className="mt-10 text-4xl mob:text-2xl laptop:text-6xl text-bold"
+            >
+              {post.title}
+            </h1>
+            <h2
+              ref={textTwo}
+              className="mt-2 text-xl max-w-4xl text-darkgray opacity-50"
+            >
+              {post.tagline}
+            </h2>
+          </div>
+          <ContentSection content={post.content}></ContentSection>
+        </main>
         <Footer />
       </div>
       {process.env.NODE_ENV === "development" && (
