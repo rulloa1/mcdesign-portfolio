@@ -135,6 +135,8 @@ export default function Home() {
                     name={project.title}
                     description={project.description}
                     href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                   />
                 </div>
               ))}

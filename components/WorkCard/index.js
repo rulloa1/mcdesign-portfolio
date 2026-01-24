@@ -17,6 +17,16 @@ const WorkCard = ({ img, name, description, onClick, href }) => {
       type={!isLink && onClick ? "button" : undefined}
       onClick={onClick}
       className={`group ${cursorClass} block w-full text-left`}
+const WorkCard = ({ img, name, description, onClick, href, ...otherProps }) => {
+  const isLink = typeof href !== "undefined";
+  const Component = isLink ? "a" : (onClick ? "button" : "div");
+
+  return (
+    <Component
+      className="group cursor-pointer block w-full text-left bg-transparent p-0 border-0"
+      onClick={onClick}
+      href={href}
+      {...otherProps}
     >
       <div
         className="relative overflow-hidden aspect-[4/5] tablet:aspect-[3/4] laptop:aspect-[16/11] bg-gray-50 dark:bg-[#111] image-reveal"
