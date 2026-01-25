@@ -1,0 +1,10 @@
+
+> react-portfolio-template@3.0 dev /app
+> next dev
+
+ready - started server on 0.0.0.0:3000, url: http://localhost:3000
+wait  - compiling...
+event - compiled client and server successfully in 1623 ms (128 modules)
+wait  - compiling / (client and server)...
+wait  - compiling...
+event - compiled client and server successfully in 720 ms (282 modules)
