@@ -1,12 +1,10 @@
 import React from "react";
 import data from "../../data/portfolio.json";
 
-const WorkCard = ({ img, name, description, onClick, href }) => {
+const WorkCard = ({ img, name, description, onClick, href, ...otherProps }) => {
   const isLink = typeof href !== "undefined";
   const Component = isLink ? "a" : onClick ? "button" : "div";
 
-  // Determine cursor class: if custom cursor is on, hide system cursor.
-  // Otherwise, use pointer for interactive elements.
   const cursorClass = data.showCursor ? "cursor-none" : "cursor-pointer";
 
   return (
@@ -16,16 +14,7 @@ const WorkCard = ({ img, name, description, onClick, href }) => {
       rel={isLink ? "noopener noreferrer" : undefined}
       type={!isLink && onClick ? "button" : undefined}
       onClick={onClick}
-      className={`group ${cursorClass} block w-full text-left`}
-const WorkCard = ({ img, name, description, onClick, href, ...otherProps }) => {
-  const isLink = typeof href !== "undefined";
-  const Component = isLink ? "a" : (onClick ? "button" : "div");
-
-  return (
-    <Component
-      className="group cursor-pointer block w-full text-left bg-transparent p-0 border-0"
-      onClick={onClick}
-      href={href}
+      className={`group ${cursorClass} block w-full text-left bg-transparent p-0 border-0`}
       {...otherProps}
     >
       <div
