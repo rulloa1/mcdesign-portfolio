@@ -34,9 +34,10 @@ const Resume = () => {
       <div className="container mx-auto px-6 laptop:px-0 mb-20">
         <Header isBlog />
         
-        {mount && (
-          <div className="mt-20 flex flex-col items-center">
-            <div className="w-full max-w-4xl bg-white/50 dark:bg-white/5 backdrop-blur-md p-10 tablet:p-20 border border-gray-100 dark:border-gray-900 shadow-2xl">
+        <main id="main-content">
+          {mount && (
+            <div className="mt-20 flex flex-col items-center">
+              <div className="w-full max-w-4xl bg-white/50 dark:bg-white/5 backdrop-blur-md p-10 tablet:p-20 border border-gray-100 dark:border-gray-900 shadow-2xl">
               <div className="flex flex-col tablet:flex-row justify-between items-start gap-10 border-b border-gray-100 dark:border-gray-900 pb-12">
                 <div className="space-y-4">
                   <h1 className="text-5xl font-playfair font-bold tracking-tighter">{data.name.toUpperCase()}</h1>
@@ -119,8 +120,9 @@ const Resume = () => {
                 </div>
               </div>
             </div>
-          </div>
-        )}
+            </div>
+          )}
+        </main>
       </div>
     </div>
   );
