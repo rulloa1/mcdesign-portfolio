@@ -1,0 +1,8 @@
+
+> react-portfolio-template@3.0 dev /app
+> next dev
+
+warn  - Port 3000 is in use, trying 3001 instead.
+ready - started server on 0.0.0.0:3001, url: http://localhost:3001
+wait  - compiling...
+event - compiled client and server successfully in 673 ms (128 modules)
